@@ -31,3 +31,7 @@ Touch devices get on-screen buttons automatically.
 
 - `?level=2` starts directly on level 1-3.
 - `&god=1` makes Cid immune to enemies (pits still count).
+
+## Cost
+
+The estimated cost of this game is around $3.
